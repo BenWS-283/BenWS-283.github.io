@@ -10,7 +10,7 @@ toc_sticky: true
 
 ## Background
 
-I'm a junior at Cornell University studying Mechanical Engineering with a minor in Computer Science (expected May 2028). I'm interested in space systems and robotics, and I enjoy projects where mechanical design, electronics, and software meet. [Add one or two sentences on what draws you to space or robotics.]
+I'm a junior at Cornell University studying Mechanical Engineering with a minor in Computer Science (expected May 2028). I enjoy  projects requiring integration of mechanical designs, electronics, and software to create iterable solutions. 
 
 ## Experience
 
@@ -34,14 +34,14 @@ I'm a junior at Cornell University studying Mechanical Engineering with a minor 
 
 Relevant coursework: Dynamics, Statics and Mechanics of Materials, Mechanical Design, Thermodynamics and Fluid Mechanics, Computer Systems Organization, Functional Programming and Data Structures, Object-Oriented Programming and Data Structures, The Mathematics of Computing
 
-## Skills
+## Skills - please fix
 
 | Category | Tools |
 |----------|-------|
-| CAD / analysis | Autodesk Fusion, Onshape, MATLAB |
-| Embedded / electronics | Arduino, RP2040, I2C, stepper motors, soldering |
-| Programming | Java, C, C++, OCaml, RISC-V Assembly |
-| Fabrication | 3D printing, machining, woodworking |
+| CAD / analysis | Autodesk Fusion, Onshape, ANSYS, MATLAB, Simulink |
+| Embedded / electronics | Arduino, RP2040, Soldering, I<sup>2</sup>C, Stepper motors, Servo motors |
+| Programming | Python, Java, C, C++, OCaml, RISC-V Assembly |
+| Fabrication | 3D printing, Bridgeport Mill, Lathe, Woodworking |
 | Other | Git, Linux |
 
 ## Beyond Engineering

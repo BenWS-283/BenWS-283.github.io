@@ -2,7 +2,6 @@
 layout: splash
 permalink: /
 title: "Ben Sedran"
-excerpt: "Mechanical engineering and computer science at Cornell | Space systems and robotics"
 header:
   overlay_color: "#2f4f6f"
   overlay_filter: 0.4
@@ -23,27 +22,27 @@ gallery:
     title: "Digital Alarm Clock"
 ---
 
-## Overview
+## Objective and Background
 
-I'm a junior at Cornell studying Mechanical Engineering with a minor in Computer Science, and I'm interested in space systems and robotics. I like projects where mechanical design, electronics, and code have to work together. This summer I built eight random positioning machines for a space-microbiology lab to simulate microgravity for microorganisms. I'm now designing a carbon fiber octocopter with firefighting capabilities on the Cornell Autonomous Drone team. This site collects the projects, with design decisions, results, and files.
+Mechanical engineering and computer science junior at Cornell, skilled in prototyping, testing, and documenting multi-discipline projects seeking an engineering internship/co-op to learn more about how professional, important solutions are created and to grow as engineer.
 
-## About Me
+This summer I built eight random positioning machines for a space-microbiology lab to simulate microgravity for expiriments on plastic degredation by bacteria and fungi in microgravity. I'm now designing a carbon fiber and PLA octocopter drone to put out fires on the Cornell University Autonomous Drone team. This site collects the projects, with design decisions, results, and files.
 
-I grew up in Bedford, MA, and now study in Ithaca, NY. Outside of class I play on Cornell Club Water Polo, and I've worked as a swim instructor and lifeguard for several years, which taught me to lead and train others. [Add a sentence about what first got you into engineering.]
+Outside of class I play on, and am equipment manager for Cornell Club Water Polo, and I play chess in my free time. and I've worked as a swim instructor and lifeguard for several years, which taught me to lead and train others. 
 
 [Read more about me]({{ site.baseurl }}/about/){: .btn .btn--primary }
 [Resume (PDF)]({{ site.baseurl }}/assets/files/Portfolio_Ben_Sedran_Resume.pdf){: .btn .btn--info }
 [LinkedIn](https://www.linkedin.com/in/ben-sedran-b151593a5){: .btn .btn--info }
 
-## Featured Projects
+## Featured Projects - if we could make just an image gallery without links please
 
-{% include gallery id="gallery" layout="half" caption="Click a project to read the full writeup." %}
+[View Projects]({{ site.baseurl }}/projects/){: .btn .btn--primary .btn--large }
 
-[View all projects]({{ site.baseurl }}/projects/){: .btn .btn--primary .btn--large }
+{% include gallery id="gallery" layout="half" %}
 
-## Tools and Technologies
+## Tools and Technologies - please fix
 
-I picked up most of these skills by building things, and each project pushed me into something new: stepper motor control, I2C communication, designing parts for 3D printing, or building a modular design that others can extend.
+I learned many of these skills in classes, but built a better understanding of these skills by applying them to actual projects.  
 
 | Area | Tools | Used in |
 |------|-------|---------|
