@@ -34,7 +34,7 @@ I'm a junior at Cornell University studying Mechanical Engineering with a minor 
 
 Relevant coursework: Dynamics, Statics and Mechanics of Materials, Mechanical Design, Thermodynamics and Fluid Mechanics, Computer Systems Organization, Functional Programming and Data Structures, Object-Oriented Programming and Data Structures, The Mathematics of Computing
 
-## Skills - please fix
+## Skills
 
 | Category | Tools |
 |----------|-------|

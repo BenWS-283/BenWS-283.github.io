@@ -34,13 +34,13 @@ Outside of class I play on, and am equipment manager for Cornell Club Water Polo
 [Resume (PDF)]({{ site.baseurl }}/assets/files/Portfolio_Ben_Sedran_Resume.pdf){: .btn .btn--info }
 [LinkedIn](https://www.linkedin.com/in/ben-sedran-b151593a5){: .btn .btn--info }
 
-## Featured Projects - if we could make just an image gallery without links please
+## Featured Projects
 
 [View Projects]({{ site.baseurl }}/projects/){: .btn .btn--primary .btn--large }
 
 {% include gallery id="gallery" layout="half" %}
 
-## Tools and Technologies - please fix
+## Tools and Technologies
 
 I learned many of these skills in classes, but built a better understanding of these skills by applying them to actual projects.  
 
