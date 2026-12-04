@@ -67,13 +67,11 @@ Finally, I was able to build the plywood box. This was done using a table saw, a
 
 ## Results
 
-The alarm clock surpassed my expectations. Initial testing showed that it functioned perfectly as an alarm clock. The time was correctly displayed with a light for AM/PM, and it buzzed at the correct time when turned on. The debounced encoders worked perfectly to adjust the either the clock or alarm hours or minutes up or down. I liked the way it looked, and because it ran off power from a USB cable running out the back, it was easy to connect to my computer and make code edits. The coin battery held by the RTC took care of making sure time was still kept when disconnected from power.
+The alarm clock surpassed my expectations. Initial testing showed that it functioned perfectly as an alarm clock. The time was correctly displayed with a light for AM/PM, and it buzzed at the correct time when turned on. The debounced encoders worked perfectly to adjust the either the clock or alarm hours or minutes up or down. I liked the way it looked, and because it ran off power from a USB cable running out the back, it was easy to connect to my computer and make code edits. The coin battery held by the RTC took care of making sure time was still kept when disconnected from power. The only design goal left to test was the loudness. 
 
 Going to sleep and setting it to wake me up, was the important test though. This revealed a big success, that even from across the room, the buzzer was loud enough to wake me up. However, it also revealed two problems. The display was bright enough to light up the area around it at night, and it was nearly impossible to glance at it and make sure the alarm was actually set to go off.  
 
-These were both quick changes to the code however, which were easy to make due to easy access via the USB cable out the back.
-
-**Lessons:** [One or two things you'd change in a second version.]
+The brightness was easy to lower, and it just required one line of code. The alarm set problem required a decision on how I wanted to show when the alarm was set. I ended up deciding that the "Alarm Set" label and light on the front should not be used to indicate that the alarm is in the mode allowing adjustments to the alarm time, but should instead be used to indicate the the alarm is in fact set. To indicate that the alarm time is being adjusted, I now used the last final dot in between the two minutes digits. 
 
 #### Bill of Materials
 
@@ -94,7 +92,3 @@ These were both quick changes to the code however, which were easy to make due t
 ## Technologies, Tools, and Techniques
 - **Microcontroller programming:** C++ on an RP2040 board: I<sup>2</sup>C communication with RTC and display, encoder and button debouncing, and overall loop
 - **Fabrication:** Circuit design and soldering, 3D printing, woodworking
-
-## Files
-- [Source code (GitHub)](https://github.com/BenWS-283/your-alarm-clock-repo)
-- [3D-printed part files (STL)]({{ site.baseurl }}/assets/files/alarm-clock-parts.zip)
