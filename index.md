@@ -16,26 +16,16 @@ gallery:
 ---
 
 <section class="home-hero">
-<img class="home-hero__photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Ben Sedran">
+<img class="home-hero__photo" src="{{ '/assets/images/profile_image.jpg' | relative_url }}" alt="Ben Sedran">
 <div class="home-hero__text">
 <h1>Ben Sedran</h1>
-<p class="home-hero__subtitle">Mechanical engineering and computer science at Cornell<br>Space systems and robotics</p>
+<p class="home-hero__subtitle">Mechanical Engineering and Computer Science at Cornell<br></p>
 <div class="home-hero__buttons">
 <a class="btn btn--primary btn--large" href="{{ '/projects/' | relative_url }}">View Projects</a>
 <a class="btn btn--inverse btn--large" href="{{ '/about/' | relative_url }}">About Me</a>
 </div>
 </div>
 </section>
-
-## Objective and Background
-
-Mechanical engineering and computer science junior at Cornell, skilled in prototyping, testing, and documenting multi-discipline projects seeking an engineering internship/co-op to learn more about how professional, important solutions are created and to grow as engineer.
-
-This summer I built eight random positioning machines for a space-microbiology lab to simulate microgravity for expiriments on plastic degredation by bacteria and fungi in microgravity. I'm now designing a carbon fiber and PLA octocopter drone to put out fires on the Cornell University Autonomous Drone team. This site collects the projects, with design decisions, results, and files.
-
-Outside of class I am a player and equipment manager for Cornell Club Water Polo, and I play chess in my free time. I worked as a pool supervisor and swim instructor for several years, which I wholeheartedly enjoyed. This gave me a chance to learn grow as a leader and learn to effectively communicate with lots of different people. 
-
-## Featured Projects
 
 <div class="home-gallery">
 {% for item in page.gallery %}
@@ -46,7 +36,14 @@ Outside of class I am a player and equipment manager for Cornell Club Water Polo
 {% endfor %}
 </div>
 
-[View Projects]({{ site.baseurl }}/projects/){: .btn .btn--primary .btn--large }
+## Objective and Background
+
+Mechanical engineering and computer science junior at Cornell, skilled in prototyping, testing, and documenting multi-discipline projects seeking an engineering internship/co-op to learn more about how professional, important solutions are created and to grow as engineer.
+
+This summer I built eight random positioning machines for a space-microbiology lab to simulate microgravity for expiriments on plastic degredation by bacteria and fungi in microgravity. I'm now designing a carbon fiber and PLA octocopter drone to put out fires on the Cornell University Autonomous Drone team. This site collects the projects, with design decisions, results, and files.
+
+Outside of class I am a player and equipment manager for Cornell Club Water Polo, and I play chess in my free time. I worked as a pool supervisor and swim instructor for several years, which I wholeheartedly enjoyed. This gave me a chance to learn grow as a leader and learn to effectively communicate with lots of different people. 
+
 [Read more about me]({{ site.baseurl }}/about/){: .btn .btn--primary }
 [Resume (PDF)]({{ site.baseurl }}/assets/files/Portfolio_Ben_Sedran_Resume.pdf){: .btn .btn--info }
 [LinkedIn](https://www.linkedin.com/in/ben-sedran-b151593a5){: .btn .btn--info }
