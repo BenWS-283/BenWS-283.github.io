@@ -1,49 +1,118 @@
 <style>
-/* Project page banner: taller, with a text shadow for readability */
+/* ===== Project page banners (the photo header on each project) ===== */
+
+/* Taller banner: more padding around the title */
 .project-page .page__hero--overlay .wrapper {
   padding-top: 5em;
   padding-bottom: 5em;
 }
 
-.page__hero--overlay .page__title,
-.page__hero--overlay .page__lead,
-.page__hero--overlay .page__lead p {
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
-}
-
-/* Banner text color: set per page with title_color, white by default */
+/* Banner title and subtitle: color comes from title_color (white if unset), plus a shadow for readability */
 .page__hero--overlay .page__title,
 .page__hero--overlay .page__lead,
 .page__hero--overlay .page__lead p {
   color: var(--hero-title-color, #fff);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
 
-/* Landing page excerpt: full opacity, heavier, readable */
-.layout--splash .page__hero--overlay .page__lead,
-.layout--splash .page__hero--overlay .page__lead p {
-  color: var(--hero-title-color, #ffffff);;
+/* Banner subtitle: full opacity and slightly bolder */
+.page__hero--overlay .page__lead,
+.page__hero--overlay .page__lead p {
   opacity: 1;
   font-weight: 500;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
 
-/* Landing page gallery: uniform image size */
-.layout--splash .gallery img {
-  width: 100%;
-  height: 240px;
+/* ===== Landing page hero: circular photo beside the title ===== */
+
+/* Centered row holding the photo and the text */
+.home-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1rem 2rem;
+}
+
+/* Circular, cropped photo */
+.home-hero__photo {
+  width: 220px;
+  height: 220px;
+  flex-shrink: 0;
+  margin: 0;
+  border-radius: 50%;
   object-fit: cover;
+  border: 4px solid rgba(128, 128, 128, 0.35);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Name, subtitle, and buttons */
+.home-hero__text h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2.6em;
+  line-height: 1.1;
+}
+
+.home-hero__subtitle {
+  margin: 0 0 1.25rem;
+  font-size: 1.15em;
+  opacity: 0.85;
+}
+
+.home-hero__buttons .btn {
+  margin: 0 0.5rem 0.5rem 0;
+}
+
+/* Phones: stack the photo above the text */
+@media (max-width: 700px) {
+  .home-hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  .home-hero__buttons .btn {
+    margin: 0 0.25rem 0.5rem;
+  }
+}
+
+/* ===== Landing page gallery ===== */
+
+/* Same-size, non-clickable gallery tiles, centered in a row */
+.home-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.home-gallery__item {
+  width: 260px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.home-gallery__item img {
   display: block;
+  width: 100%;
+  height: 180px;
+  margin: 0;
+  object-fit: cover;
+  border: 2px solid rgba(128, 128, 128, 0.6);
+  border-radius: 12px;
 }
 
-/* Projects grid: two cards per row, one on phones */
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
-  margin: 2rem 0;
+.home-gallery__item figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.9em;
+  font-weight: 500;
 }
 
-/* Projects page: use the full content width */
+/* ===== Projects page ===== */
+
+/* Use the full content width instead of leaving room for a sidebar */
 .projects-index .page {
   float: none;
   width: 100%;
@@ -56,13 +125,19 @@
   width: 100%;
 }
 
-.project-grid { gap: 1.5rem; }
+/* Card grid: two per row, one on phones */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
 
 @media (max-width: 700px) {
   .project-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Card */
+/* Card: bordered box that lifts slightly on hover */
 .project-card {
   display: flex;
   flex-direction: column;
@@ -78,6 +153,7 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
+/* Card image: fixed height, cropped to fit */
 .project-card__image { display: block; }
 
 .project-card__image img {
@@ -89,6 +165,7 @@
   border-bottom: 2px solid rgba(128, 128, 128, 0.6);
 }
 
+/* Card text area: title, blurb, tools */
 .project-card__body {
   display: flex;
   flex-direction: column;
@@ -96,6 +173,7 @@
   padding: 1.25rem 1.5rem 1.5rem;
 }
 
+/* Card title: cancel the theme's heading underline and padding */
 .project-card__body h2 {
   margin: 0 0 0.5rem;
   padding: 0;
@@ -113,7 +191,7 @@
   font-size: 0.95em;
 }
 
-/* Tool tags pinned to the bottom of the card */
+/* Tool tags: pinned to the bottom of the card, pill-shaped */
 .project-card__tools {
   margin-top: auto;
   line-height: 2;
@@ -131,6 +209,7 @@
 </style>
 
 {% if page.title_color %}
+<!-- Per-page banner text color: sets the CSS variable from the title_color front matter field -->
 <script>
   document.documentElement.style.setProperty('--hero-title-color', '{{ page.title_color | escape }}');
 </script>
