@@ -2,7 +2,7 @@
 layout: splash
 permalink: /
 title: "Ben Sedran"
-excerpt: "Mechanical engineering and computer science at Cornell | Space systems and robotics"
+excerpt: 
 gallery:
   - image_path: /assets/images/RPM_image.jpg
     alt: "Random positioning machine for microgravity simulation"
@@ -12,14 +12,14 @@ gallery:
     title: "Digital Alarm Clock"
   - image_path: /assets/images/octodrone.jpg
     alt: "Octocopter drone nearly ready for test flight"
-    title: "Octocopter drone in progress"
+    title: "Octocopter Drone (In Progress)"
 ---
 
 <section class="home-hero">
 <img class="home-hero__photo" src="{{ '/assets/images/profile_image.jpg' | relative_url }}" alt="Ben Sedran">
 <div class="home-hero__text">
 <h1>Ben Sedran</h1>
-<p class="home-hero__subtitle">Mechanical Engineering and Computer Science at Cornell<br></p>
+<p class="home-hero__subtitle">Mechanical Engineering and Computer Science at Cornell University<br></p>
 <div class="home-hero__buttons">
 <a class="btn btn--primary btn--large" href="{{ '/projects/' | relative_url }}">View Projects</a>
 <a class="btn btn--inverse btn--large" href="{{ '/about/' | relative_url }}">About Me</a>
@@ -38,7 +38,7 @@ gallery:
 
 ## Objective and Background
 
-Mechanical engineering and computer science junior at Cornell, skilled in prototyping, testing, and documenting multi-discipline projects seeking an engineering internship/co-op to learn more about how professional, important solutions are created and to grow as engineer.
+Mechanical engineering and computer science junior at Cornell, skilled in prototyping, testing, and documenting multi-discipline projects seeking an engineering internship/co-op to learn more about how professional, important solutions are created from idea all the way to manufacture.
 
 This summer I built eight random positioning machines for a space-microbiology lab to simulate microgravity for expiriments on plastic degredation by bacteria and fungi in microgravity. I'm now designing a carbon fiber and PLA octocopter drone to put out fires on the Cornell University Autonomous Drone team. This site collects the projects, with design decisions, results, and files.
 

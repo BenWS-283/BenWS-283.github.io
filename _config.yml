@@ -6,7 +6,7 @@ baseurl: ""
 author:
   name: "Ben Sedran"
   avatar: "/assets/images/profile_image.jpg"
-  bio: "ME + CS at Cornell. Space systems and robotics."
+  bio: "ME + CS at Cornell."
   location: "Ithaca, NY"
   links:
     - label: "GitHub"
