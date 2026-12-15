@@ -62,7 +62,7 @@ After building one of these RPMs exactly as described in the original design and
 
 The solution I came up with was an inner frame that modules can be bolted onto. A module holds a anywhere from 6 to 24 of a specific type of sample container, depending on their size and type. I designed modules for two sizes of petri dishes, two sizes of conical tubes, two sizes of culture flasks, and a stack of 96 well plates. 
 
-Gallery here?
+{% include photo-gallery.html id="gallery" size="small" %}
 
 Another change I made was changing the motor mounts to be able to hold Nema 17 steppers of different torques more easily. I regret that I did not take a good picture of this, but the basic idea was to support the motors from below instead of from the back. 
 
@@ -99,4 +99,4 @@ I made a repository for the lab to keep track of the build and use procedures fo
 
 I tried to make this as detailed as possible so anyone, even without mechanical engineering experience, could understand. I included detailed circuit diagrams, mechanical assembly steps, STL and step files, and all necessary Arduino and Python code. 
 
-![Documentation]({{ site.baseurl }}/assets/images/Github_image.png){: style="width: 45%;"}
+![Documentation]({{ site.baseurl }}/assets/images/Github_image.png)
